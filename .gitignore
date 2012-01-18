@@ -1,2 +1,4 @@
 .DS_Store
 js/min
+config.bat
+node_modules
